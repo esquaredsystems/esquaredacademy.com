@@ -10,8 +10,8 @@ lang: en
 # URL settings
 # - Custom domain (e.g. esquaredacademy.com) or a <username>.github.io repo: leave baseurl empty.
 # - Any other repo (e.g. github.com/<username>/esquared-website): set baseurl to "/esquared-website".
-url: ""
-baseurl: ""
+url: "https://esquaredsystems.github.io"
+baseurl: "/esquaredacademy.com"
 
 # Contact details shown in the header button, contact page and footer
 contact:
@@ -26,7 +26,7 @@ practice_url: ""
 
 # Main menu
 nav:
-  - title: Home
+  - title: Esquared Academy
     url: /
   - title: Gallery
     url: /gallery/
