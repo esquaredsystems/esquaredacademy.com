@@ -1,0 +1,14 @@
+<footer class="site-footer">
+  <div class="wrap footer-in">
+    <div>
+      <p class="footer-brand">{{ site.title }}</p>
+      <p class="footer-tag">{{ site.tagline }}</p>
+    </div>
+    <div class="footer-contact">
+      <p>PTCL: <a href="tel:{{ site.contact.ptcl_link }}">{{ site.contact.ptcl }}</a></p>
+      <p>Phone: <a href="tel:{{ site.contact.mobile_link }}">{{ site.contact.mobile }}</a></p>
+      <p>{{ site.contact.city }}</p>
+    </div>
+  </div>
+  <div class="wrap footer-copy">Copyright © {{ site.time | date: '%Y' }} {{ site.title }}</div>
+</footer>

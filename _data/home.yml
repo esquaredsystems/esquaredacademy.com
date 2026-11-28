@@ -1,0 +1,23 @@
+services:
+  - title: O Level Tuition
+    icon: book
+    text: We have more than a decade of experience teaching all the common O Level subjects.
+  - title: Private O Level (2-year programme)
+    icon: cap
+    text: Students who want to complete O Level privately can join our two-year O Level programme.
+  - title: Skills
+    icon: laptop
+    text: "Our private students learn Microsoft Office, programming, graphic design and website development."
+  - title: Extracurriculars
+    icon: ball
+    text: Table tennis, football, Monopoly and eSports.
+
+subject_groups:
+  - title: Compulsory
+    subjects: [Pakistan Studies, Islamiyat, Urdu, English, Mathematics]
+  - title: Science
+    subjects: [Physics, Chemistry, Biology]
+  - title: Commerce
+    subjects: [Accounting, Economics, Business Studies]
+  - title: Other Subjects
+    subjects: [Additional Mathematics, Computer Science]

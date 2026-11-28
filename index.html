@@ -1,0 +1,77 @@
+---
+layout: default
+title: Home
+---
+<section class="hero">
+  <div class="wrap hero-in">
+    <div class="hero-text">
+      <p class="eyebrow">Welcome to</p>
+      <h1>Esquared Academy</h1>
+      <p class="hero-tag">{{ site.tagline }}</p>
+      <p class="hero-lead">Cambridge O Level tuition in Karachi, with small groups, a two-year private programme, computer skills and activities outside the classroom.</p>
+      <div class="hero-actions">
+        <a class="btn" href="{{ '/contact/' | relative_url }}">Admission</a>
+        <a class="btn btn-ghost" href="#subjects">See subjects</a>
+      </div>
+    </div>
+    <div class="hero-logo">
+      <img src="{{ '/assets/images/logo.png' | relative_url }}" alt="Esquared Academy logo" width="388" height="523">
+    </div>
+  </div>
+</section>
+
+<section class="section" id="services">
+  <div class="wrap">
+    <p class="eyebrow">Our Services</p>
+    <h2>A holistic learning environment that makes students competent in academics and skills</h2>
+    <div class="cards">
+      {% for s in site.data.home.services %}
+      <article class="card">
+        <div class="card-icon">{% include icon.html name=s.icon %}</div>
+        <h3>{{ s.title }}</h3>
+        <p>{{ s.text }}</p>
+      </article>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="section section-alt" id="subjects">
+  <div class="wrap">
+    <p class="eyebrow">O Level Tuition</p>
+    <h2>Subjects we offer</h2>
+    <p class="section-lead">Students choose their subjects freely from the list below.</p>
+    <div class="subjects">
+      {% for g in site.data.home.subject_groups %}
+      <div class="subject-group">
+        <h3>{{ g.title }}</h3>
+        <ul>
+          {% for sub in g.subjects %}<li>{{ sub }}</li>{% endfor %}
+        </ul>
+      </div>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <p class="eyebrow">Gallery</p>
+    <h2>Inside the academy</h2>
+    {% include gallery-grid.html %}
+    <p class="more"><a href="{{ '/gallery/' | relative_url }}">Open the gallery →</a></p>
+  </div>
+</section>
+
+<section class="cta">
+  <div class="wrap cta-in">
+    <div>
+      <h2>Contact us</h2>
+      <p>Call us to ask about admission, subjects or timings.</p>
+    </div>
+    <div class="cta-phones">
+      <a class="btn btn-light" href="tel:{{ site.contact.mobile_link }}">Phone: {{ site.contact.mobile }}</a>
+      <a class="btn btn-ghost-light" href="tel:{{ site.contact.ptcl_link }}">PTCL: {{ site.contact.ptcl }}</a>
+    </div>
+  </div>
+</section>

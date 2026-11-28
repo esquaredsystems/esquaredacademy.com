@@ -1,0 +1,20 @@
+---
+layout: page
+title: Contact Us
+permalink: /contact/
+intro: Call us about admission, subjects or class timings.
+---
+<div class="contact-grid">
+  <a class="contact-card" href="tel:{{ site.contact.mobile_link }}">
+    <span class="contact-label">Phone</span>
+    <span class="contact-value">{{ site.contact.mobile }}</span>
+  </a>
+  <a class="contact-card" href="tel:{{ site.contact.ptcl_link }}">
+    <span class="contact-label">PTCL</span>
+    <span class="contact-value">{{ site.contact.ptcl }}</span>
+  </a>
+  <div class="contact-card">
+    <span class="contact-label">Location</span>
+    <span class="contact-value">{{ site.contact.city }}</span>
+  </div>
+</div>

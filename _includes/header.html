@@ -1,0 +1,18 @@
+<header class="site-header">
+  <div class="wrap header-in">
+    <a class="brand" href="{{ '/' | relative_url }}">
+      <img src="{{ '/assets/images/logo.png' | relative_url }}" alt="" width="29" height="40">
+      <span>{{ site.title }}</span>
+    </a>
+    <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Open menu">
+    <label for="nav-toggle" class="nav-button" aria-hidden="true"><span></span><span></span><span></span></label>
+    <nav class="site-nav" aria-label="Main">
+      {% for item in site.nav %}
+        {% assign item_url = item.url | relative_url %}
+        <a href="{{ item_url }}"{% if page.url == item.url %} aria-current="page"{% endif %}>{{ item.title }}</a>
+      {% endfor %}
+      {% if site.practice_url and site.practice_url != "" %}<a class="nav-plain" href="{{ site.practice_url }}">Student login</a>{% endif %}
+      <a class="btn btn-small" href="{{ '/contact/' | relative_url }}">Get in Touch</a>
+    </nav>
+  </div>
+</header>

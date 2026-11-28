@@ -1,0 +1,44 @@
+# Site settings for Esquared Academy (Jekyll, GitHub Pages compatible)
+
+title: Esquared Academy
+tagline: "...we stand for Ethics & Education"
+description: >-
+  Esquared Academy in Karachi offers Cambridge O Level tuition, a two-year
+  private O Level programme, computer skills and extracurricular activities.
+lang: en
+
+# URL settings
+# - Custom domain (e.g. esquaredacademy.com) or a <username>.github.io repo: leave baseurl empty.
+# - Any other repo (e.g. github.com/<username>/esquared-website): set baseurl to "/esquared-website".
+url: ""
+baseurl: ""
+
+# Contact details shown in the header button, contact page and footer
+contact:
+  ptcl: "021 36341974"
+  ptcl_link: "+922136341974"
+  mobile: "0336 3222369"
+  mobile_link: "+923363222369"
+  city: "Karachi, Pakistan"
+
+# Link to the Maths 4024 daily practice app. Leave empty to hide the "Student login" button.
+practice_url: ""
+
+# Main menu
+nav:
+  - title: Home
+    url: /
+  - title: Gallery
+    url: /gallery/
+  - title: Contact
+    url: /contact/
+
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor

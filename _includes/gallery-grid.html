@@ -1,0 +1,13 @@
+<div class="gallery">
+  {% for g in site.data.gallery %}
+  <figure class="gallery-item">
+    {% if g.image and g.image != "" %}
+      {% capture img_path %}/assets/images/gallery/{{ g.image }}{% endcapture %}
+      <img src="{{ img_path | relative_url }}" alt="{{ g.label }}" loading="lazy">
+    {% else %}
+      <div class="gallery-placeholder" aria-hidden="true"><span>{{ g.label }}</span></div>
+    {% endif %}
+    <figcaption><strong>{{ g.label }}</strong>{{ g.caption }}</figcaption>
+  </figure>
+  {% endfor %}
+</div>

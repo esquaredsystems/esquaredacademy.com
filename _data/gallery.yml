@@ -1,0 +1,8 @@
+# Put photos in assets/images/gallery/ and write the file name in "image".
+# Items without an image show a plain placeholder.
+- label: Classroom
+  caption: We teach in small groups of students to make learning effective.
+  image: ""
+- label: Computer Lab
+  caption: Students learn Microsoft Office, programming, design and web development.
+  image: ""
